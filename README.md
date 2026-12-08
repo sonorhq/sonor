@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <strong>A music player for the music server you already run.</strong><br>
+  <strong>Your music, from your own server.</strong><br>
   macOS · Windows · Linux · Android · iPhone · iPad
 </p>
 
@@ -19,16 +19,39 @@
   <img alt="Sonor's home screen on the desktop, with a song playing in the side panel" src=".github/assets/screenshots/desktop-home.webp" width="900">
 </p>
 
-Sonor plays your own music library from a server you already run: Navidrome and other Subsonic
-or OpenSubsonic servers, Jellyfin, Emby and Plex. It runs on desktop (macOS, Windows, Linux) and
-mobile (Android with Android Auto; iPhone and iPad, with CarPlay on iPhone).
+Sonor is a music player for Navidrome and other Subsonic or OpenSubsonic servers, Jellyfin, Emby
+and Plex. It runs on macOS, Windows, Linux, Android (with Android Auto), iPhone (with CarPlay) and
+iPad.
 
-- Gapless playback, play next and add to the queue, likes and playlists.
-- Downloads for offline listening, and the next songs cached ahead as you play.
-- Lyrics, media keys on the desktop, Now Playing on macOS and Linux, and lock screen controls
-  on Android, iPhone and iPad.
+- **Offline downloads:** keep albums, playlists and songs on the device.
+- **Play on your other devices:** control your other Sonor devices on the same network, or move the
+  queue between them.
+- **Cast to speakers and TVs:** Chromecast everywhere, DLNA on desktop and Android, AirPlay on
+  iPhone and iPad.
+- **Synced lyrics:** from your server, or from LRCLIB when it has none.
+- **Likes, ratings and top songs.**
+- **Gapless playback.**
+- **CarPlay and Android Auto.**
+- **Siri,** on iPhone and iPad.
+- **Scrobbling, with a switch.**
+- **Playlists and queue.**
+- **Radio from any song.**
 
-This repository holds what is published for it: the public beta builds and the LGPL source
+Also: updates in the app, lock screen and headphone controls on Android, iPhone and iPad, the next
+songs loaded ahead, media keys on the desktop, Now Playing on macOS and Linux, the system tray,
+privacy choices, and an accent colour the app icon follows. The full list, with where each one
+works, is on [sonor.fi](https://sonor.fi/#features).
+
+With Plex there are no likes, no radio from a song and no playing on your other devices; lyrics
+come from LRCLIB, and offline downloads need a server that allows sync.
+
+With a discovery provider on your server (Octo, octo-fiesta or Aurral), Sonor also finds music you
+don't have yet: mixes, stations and charts, search beyond your library, and adding what you like to
+your library. What you get depends on the provider. Sonor never downloads music from the internet
+itself. Your server does, with the tools you connect to it.
+[How music discovery works](https://sonor.fi/discover).
+
+This repository holds what is published for Sonor: the public beta builds and the LGPL source
 bundles of the libraries its desktop apps include. Sonor's own source code is not public.
 
 ## Screenshots
@@ -84,7 +107,7 @@ These are betas: expect bugs. To report one, or to suggest something,
 
 ## LGPL source bundles
 
-Sonor's desktop builds (macOS, Linux, Windows) include libmpv, FFmpeg and other libraries
+Sonor's desktop builds (macOS, Windows, Linux) include libmpv, FFmpeg and other libraries
 licensed under the GNU Lesser General Public License. Sonor itself is not open source, but those
 libraries are separate files inside the installed app (dynamically linked), so you may swap them
 for your own builds of the same libraries.
