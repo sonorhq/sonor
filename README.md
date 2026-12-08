@@ -8,7 +8,7 @@
 
 <p align="center">
   <strong>A music player for the music server you already run.</strong><br>
-  macOS · Windows · Linux · Android · iOS
+  macOS · Windows · Linux · Android · iPhone · iPad
 </p>
 
 <p align="center">
@@ -19,13 +19,14 @@
   <img alt="Sonor's home screen on the desktop, with a song playing in the side panel" src=".github/assets/screenshots/desktop-home.webp" width="900">
 </p>
 
-Sonor plays your own music library from a server you already run: Subsonic and OpenSubsonic
-servers (Navidrome, Gonic, Airsonic, Ampache, LMS and others), Jellyfin and Emby. It runs on
-desktop (macOS, Windows, Linux) and mobile (Android with Android Auto, iOS with CarPlay).
+Sonor plays your own music library from a server you already run: Navidrome and other Subsonic
+or OpenSubsonic servers, Jellyfin, Emby and Plex. It runs on desktop (macOS, Windows, Linux) and
+mobile (Android with Android Auto; iPhone and iPad, with CarPlay on iPhone).
 
 - Gapless playback, play next and add to the queue, likes and playlists.
 - Downloads for offline listening, and the next songs cached ahead as you play.
-- Lyrics, and the system's media keys and now-playing controls on every platform.
+- Lyrics, media keys on the desktop, Now Playing on macOS and Linux, and lock screen controls
+  on Android, iPhone and iPad.
 
 This repository holds what is published for it: the public beta builds and the LGPL source
 bundles of the libraries its desktop apps include. Sonor's own source code is not public.
@@ -61,7 +62,7 @@ ships for:
 | Linux (x86-64) | `…-x86_64.AppImage`, or `…-x86_64.pkg.tar.zst` for Arch |
 | Android (arm64) | `…-android.apk` |
 
-iOS betas go through TestFlight.
+iPhone and iPad betas go through [TestFlight](https://testflight.apple.com/join/4wTvkRjG).
 
 **Every beta build expires 90 days after it is built.** The app warns two weeks before, and once
 expired it shows a notice and no longer plays music. Download the newest beta from Releases to
@@ -71,11 +72,12 @@ Notes for installing:
 
 - **Windows:** the installer is not code-signed yet, so SmartScreen may warn. Choose
   *More info* → *Run anyway*.
-- **Linux:** make the AppImage executable (`chmod +x Sonor-*.AppImage`) and run it. On Arch,
-  run `sudo pacman -U sonor-*.pkg.tar.zst`.
+- **Linux:** make the AppImage executable (`chmod +x sonor-*.AppImage`) and run it. The AppImage
+  needs glibc 2.35 or newer and WebKitGTK 4.1. On Arch, run `sudo pacman -U sonor-*.pkg.tar.zst`.
 - **Android:** allow installing from your browser or file manager, then open the APK.
 
-Check a download against the release's `SHA256SUMS` with `shasum -a 256 -c SHA256SUMS`.
+Check a download against the release's `SHA256SUMS` with
+`shasum -a 256 -c --ignore-missing SHA256SUMS`.
 
 These are betas: expect bugs. To report one, or to suggest something,
 [open an issue](https://github.com/sonorhq/sonor/issues).
