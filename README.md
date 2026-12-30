@@ -37,7 +37,8 @@ the tablet, and in the car with CarPlay and Android Auto. It is in public beta.
 - **In the car.** Browse and play from the car's screen with CarPlay and Android Auto, downloads
   included. On iPhone and iPad, ask Siri for an album, artist, playlist or song.
 - **Synced lyrics.** The lyrics follow the line being sung. When your server has none, Sonor gets
-  them from LRCLIB.
+  them from LRCLIB. Lyrics in Japanese, Chinese, Korean, Cyrillic, Greek or Indian scripts also get
+  a line in Latin letters to sing along, made on your device.
 - **Your library.** Likes, ratings and an artist's top songs. Playlists you can make, copy, sort
   and reorder. A queue that picks up where you left off.
 - **Radio.** Start from a song, album or artist and the queue fills with similar music from your
@@ -56,7 +57,7 @@ where each one works, is on [sonor.fi](https://sonor.fi/#features).
 
 <p align="center">
   <img alt="A playlist on the desktop, with the song it plays in the Now Playing panel" src=".github/assets/screenshots/desktop-nowplaying.webp" width="49%">
-  <img alt="Synced lyrics on the desktop, beside an album page, with the line being sung highlighted" src=".github/assets/screenshots/desktop-lyrics.webp" width="49%">
+  <img alt="Synced lyrics on the desktop, beside an album page, with the Japanese line being sung highlighted and the same line in Latin letters under it" src=".github/assets/screenshots/desktop-lyrics.webp" width="49%">
 </p>
 <p align="center">
   <img alt="The Discover page on the desktop: mixes made for you, stations and charts" src=".github/assets/screenshots/desktop-discover.webp" width="49%">
@@ -65,7 +66,7 @@ where each one works, is on [sonor.fi](https://sonor.fi/#features).
 <p align="center">
   <img alt="The home screen on a phone, with quick picks and recently played albums" src=".github/assets/screenshots/phone-home.webp" width="23%">
   <img alt="Now Playing on a phone, with the cover and the playback controls" src=".github/assets/screenshots/phone-nowplaying.webp" width="23%">
-  <img alt="Synced lyrics on a phone, with the line being sung highlighted" src=".github/assets/screenshots/phone-lyrics.webp" width="23%">
+  <img alt="Synced lyrics on a phone, with the Japanese line being sung highlighted and the same line in Latin letters under it" src=".github/assets/screenshots/phone-lyrics.webp" width="23%">
   <img alt="The Downloads tab of the library on a phone, listing albums and a playlist kept on the device" src=".github/assets/screenshots/phone-offline.webp" width="23%">
 </p>
 
